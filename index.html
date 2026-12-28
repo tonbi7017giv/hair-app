@@ -35,6 +35,37 @@
       <label for="chest-length">ロング</label>
     </div>
 
+    <div id="app3" style="display: none">
+      <input type="radio" id="choice" name="how-order" value="choice" />
+      <label for="choice">画像や選択肢からヘアスタイルを選ぶ</label>
+      <input type="radio" id="words" name="how-order" value="words" />
+      <label for="words">希望のヘアスタイルを文章で伝える</label>
+
+      <button>次へ</button>
+    </div>
+
+    <div id="form-action" style="display: none">
+      <form action="/submit" method="post">
+        <label for="hair-order">希望のヘアスタイルを入力する</label>
+        <textarea
+        id="hair-order"
+        name="hair-order"
+        rows="5"
+        cols="40"
+        placeholder="ここに入力してください"
+        maxlength="500"
+        required
+        ></textarea>
+
+       <button>確認画面へ</button>
+      </form>
+    </div>
+
+    <div id="confirm" style="display: none">
+      <h2>まだ送信は完了していません</h2>
+      <p id="send-check"></p>
+    </div>
+
     <script src="script.js"></script>
   </body>
 </html>
