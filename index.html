@@ -42,28 +42,88 @@
       <label for="words">希望のヘアスタイルを文章で伝える</label>
 
       <button>次へ</button>
+      <p id="result2"></p>
     </div>
 
     <div id="form-action" style="display: none">
       <form action="/submit" method="post">
         <label for="hair-order">希望のヘアスタイルを入力する</label>
         <textarea
-        id="hair-order"
-        name="hair-order"
-        rows="5"
-        cols="40"
-        placeholder="ここに入力してください"
-        maxlength="500"
-        required
+          id="hair-order"
+          name="hair-order"
+          rows="5"
+          cols="40"
+          placeholder="ここに入力してください"
+          maxlength="500"
+          required
         ></textarea>
 
-       <button>確認画面へ</button>
+        <button>確認画面へ</button>
       </form>
     </div>
 
     <div id="confirm" style="display: none">
       <h2>まだ送信は完了していません</h2>
       <p id="send-check"></p>
+    </div>
+
+    <div id="pic-choice" style="display: none">
+      <h2 id="pick-haircut">「参考にしたいヘアスタイルを選んでください」</h2>
+      <input
+        type="radio"
+        id="hairstyle-very-short"
+        name="hairstyle"
+        value="very-short"
+      />
+      <label for="hairstyle-very-short">ベリーショート</label>
+      <input
+        type="radio"
+        id="hairstyle-short-bob"
+        name="hairstyle"
+        value="short-bob"
+      />
+      <label for="hairstyle-short-bob">ショートボブ</label>
+      <input
+        type="radio"
+        id="hairstyle-layer-bob"
+        name="hairstyle"
+        value="layer-bob"
+      />
+      <label for="hairstyle-layer-bob">レイヤーボブ</label>
+
+      <button>次へ</button>
+    </div>
+
+    <div id="reason-select" style="display: none">
+      <h2 id="pick-haircut">「この写真のどこが気に入りましたか？」</h2>
+      <input
+        type="checkbox"
+        id="reason-light"
+        name="reasons"
+        value="light"
+      />
+      <label for="reason-light">全体的に軽くしたい(毛量)</label>
+       <input
+        type="checkbox"
+        id="reason-manageable"
+        name="reasons"
+        value="manageable"
+      />
+      <label for="reason-manageable">はねやすいからまとまるようにしたい</label>
+      <input
+        type="checkbox"
+        id="reason-really-short"
+        name="reasons"
+        value="really-short"
+      />
+      <label for="reason-really-short">とにかく短くしたい</label>
+      <input
+        type="checkbox"
+        id="reason-little-off"
+        name="reasons"
+        value="little-off"
+      />
+      <label for="reason-little-off">少しだけ切りたい</label>
     </div>
 
     <script src="script.js"></script>

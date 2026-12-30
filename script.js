@@ -30,6 +30,13 @@ methodButton.addEventListener("click", function () {
   if (selectedMethod && selectedMethod.value === "words") {
     document.getElementById("app3").style.display = "none";
     document.getElementById("form-action").style.display = "block";
+
+  } else if(selectedMethod && selectedMethod.value === "choice") {
+    document.getElementById("app3").style.display = "none";
+    document.getElementById("pic-choice").style.display = "block";
+  } else {
+    document.getElementById("result2").textContent =
+    "どちらか選択してください";
   }
 });
 
